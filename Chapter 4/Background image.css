@@ -1,0 +1,15 @@
+    div{
+        width: 400px;
+        height: 200px;
+        background-color: #7aa847;
+        margin: 10px auto;
+        background-image: url(background.jpg);
+        background-size: cover;
+        box-shadow: 2px 2px 15px black;
+        
+    }
+    h2{
+        color: whitesmoke;
+        text-align: center;
+        padding: 20%;
+    }

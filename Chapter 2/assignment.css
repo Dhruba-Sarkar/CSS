@@ -1,0 +1,116 @@
+/* General Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, #141e30, #243b55);
+    color: white;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Table Styling - Glassmorphism */
+table {
+    width: 80%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    text-align: center;
+}
+
+caption {
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 10px;
+}
+
+th {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* Form Styling */
+form {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(100px);
+    padding: 20px;
+    border-radius: 12px;
+    width: 60%;
+    margin-top: 20px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Labels and Inputs */
+label {
+    display: inline-block;
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+input, select, textarea {
+    width: 100%;
+    margin: 10px 0;
+    font-size: 1rem;
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    color: white;
+}
+
+/* Dropdown Fix - Text Now Visible */
+select {
+    color: white;
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* Dropdown Hover */
+select:hover {
+    background: rgba(255, 255, 255, 0.5);
+}
+
+/* Dropdown Selected Option Fix */
+select option {
+    background: #243b55; /* Dark background */
+    color: white; /* Visible text */
+}
+
+/* Radio Buttons - Positioned Beside Text */
+input[type="radio"] {
+    display: inline-block;
+    width: auto;
+    margin-right: 5px;
+}
+
+/* Button Styling */
+button {
+    background: linear-gradient(to right, #ff512f, #dd2476);
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 4px 12px rgba(255, 81, 47, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    table, form {
+        width: 90%;
+    }
+}
